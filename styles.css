@@ -126,7 +126,7 @@ section { display: flex; flex-direction: column; gap: 16px; }
 .card:hover .btn { background: var(--yellow); }
 
 dt { font: 20px/1.3 var(--label); color: var(--blue-deep); }
-.timeline + .lecture { margin-top: 28px; }
+.samples { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 24px; max-width: none; }
 
 /* ---------- one project ---------- */
 .case-head { display: flex; flex-direction: column; gap: 18px; }
