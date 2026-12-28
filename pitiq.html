@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PitIQ · Hesham Elshimy</title>
+  <meta name="description" content="PitIQ: Educational quiz and assessment platform built at Sprints. Case study by Hesham Elshimy — Next.js, NestJS, Prisma and PostgreSQL.">
+  <meta property="og:title" content="PitIQ · Hesham Elshimy">
+  <meta property="og:description" content="Educational quiz and assessment platform for academies, training centers, schools and universities.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://elshimy127.github.io/media/pitiq-overview-poster.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' font-family='cursive' font-weight='700' text-anchor='middle' fill='%23ffd54a'%3Eh%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="page" id="top">
+
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="index.html">hesham<span>.</span></a>
+    <div class="nav-links">
+      <a href="index.html#projects" aria-current="page">projects</a>
+      <a href="index.html#teaching">teaching</a>
+      <a href="index.html#experience">experience</a>
+      <a href="index.html#skills">skills</a>
+      <a href="#contact">contact</a>
+    </div>
+  </nav>
+
+  <main id="main">
+    <div class="breadcrumb">
+      <a class="back-link" href="index.html#projects">&larr; back to all projects</a>
+    </div>
+
+    <header class="case-header">
+      <div class="case-kicker">
+        <span class="tag">Sprints virtual internship</span>
+        <span class="case-tagline">"Pause. Assess. Advance."</span>
+      </div>
+      <h1>PitIQ</h1>
+      <p class="case-pitch">An educational quiz and assessment platform for academies, training centers, schools and universities — built in one month by a team of five.</p>
+
+      <dl class="facts">
+        <div>
+          <dt>My role</dt>
+          <dd>Student Journey Owner (Full-Stack)</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Team of 5</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>1 month · Sprints, 2026</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>Next.js, NestJS, Prisma, PostgreSQL</dd>
+        </div>
+      </dl>
+      <p class="private-note">Repositories are private. Both videos below use demo data.</p>
+    </header>
+
+    <section aria-labelledby="overview-heading">
+      <h2 id="overview-heading" class="section-title"><span>quick overview</span></h2>
+      <figure class="video-block">
+        <span class="video-tape" aria-hidden="true">1:05 overview</span>
+        <div class="video-frame">
+          <video controls playsinline preload="none" poster="media/pitiq-overview-poster.jpg" width="1920" height="1080" aria-describedby="pitiq-ov-cap">
+            <source src="media/pitiq-overview.mp4" type="video/mp4">
+            <a href="media/pitiq-overview.mp4">Download the PitIQ overview video (MP4)</a>
+          </video>
+        </div>
+        <figcaption id="pitiq-ov-cap">Fast explanation of the PitIQ idea (1:05, with audio). Shows demo data.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="my-role-heading">
+      <div class="my-work-card">
+        <h2 id="my-role-heading" class="section-title"><span>what I did</span></h2>
+        <ul class="my-work-list">
+          <li>
+            <strong>Owned the full student journey</strong>
+            Took responsibility for the student experience end to end, from the dashboard and quiz-taking through to results.
+          </li>
+          <li>
+            <strong>Designed the UI identity &amp; design system</strong>
+            Created PitIQ's visual language and reusable UI components so the portal stayed consistent across screens.
+          </li>
+          <li>
+            <strong>Built the Student Portal in Next.js</strong>
+            Implemented the student-facing pages: dashboard, quiz-taking interface and results screens.
+          </li>
+          <li>
+            <strong>Built the NestJS orchestrator layer</strong>
+            Implemented the backend layer that coordinates quiz flow and core business logic.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-label="Problem and idea">
+      <div class="two-col">
+        <div class="note-box">
+          <h2>The problem</h2>
+          <p>Academies, training centers, schools and universities often piece together generic forms for exams — losing timed attempts, integrity checks, question reuse and clean reporting along the way.</p>
+        </div>
+        <div class="note-box">
+          <h2>The idea</h2>
+          <p>One dedicated assessment platform with a focused Student Portal for taking quizzes and reviewing results, paired with an Admin Console for managing question banks, invitations, integrity flags and analytics.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="how-heading">
+      <h2 id="how-heading" class="section-title"><span>how the student flow works</span></h2>
+      <ol class="journey-list">
+        <li>
+          <h3>Open a quiz</h3>
+          <p>Students sign in, open an assigned quiz from the Next.js dashboard, and start a timed attempt.</p>
+        </li>
+        <li>
+          <h3>Orchestrated quiz flow</h3>
+          <p>The NestJS orchestrator layer coordinates quiz flow and core business logic behind the portal.</p>
+        </li>
+        <li>
+          <h3>Submit &amp; see results</h3>
+          <p>Students submit their attempt and review their results on the results screen.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="team-section" aria-labelledby="team-heading">
+      <h2 id="team-heading" class="team-heading">What the team built</h2>
+      <p class="team-note">PitIQ was built by a team of 5 during our 1-month internship at Sprints. The full platform shown in the tour includes shared team work:</p>
+      <ul class="team-list">
+        <li>Sign-up and sign-in flows</li>
+        <li>Quiz search and discovery</li>
+        <li>Timed attempts and multiple question types</li>
+        <li>Integrity monitoring (tab switching, copying, losing focus)</li>
+        <li>Results breakdown and certificates</li>
+        <li>Admin console and user management</li>
+        <li>Shared question bank</li>
+        <li>Email invitations</li>
+        <li>Analytics and flagged attempts review</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="tour-heading">
+      <h2 id="tour-heading" class="section-title"><span>full product tour</span></h2>
+      <figure class="video-block">
+        <span class="video-tape" aria-hidden="true">3:09 tour</span>
+        <div class="video-frame">
+          <video controls playsinline preload="none" poster="media/pitiq-tour-poster.jpg" width="1920" height="1080" aria-describedby="pitiq-tour-cap">
+            <source src="media/pitiq-tour.mp4" type="video/mp4">
+            <a href="media/pitiq-tour.mp4">Download the PitIQ product tour video (MP4)</a>
+          </video>
+        </div>
+        <figcaption id="pitiq-tour-cap">Full walkthrough of both the Student Portal and Admin Console (3:09, with audio). Shows demo data.</figcaption>
+      </figure>
+    </section>
+
+    <nav class="next-project" aria-label="Other project">
+      <div>
+        <small>Next project</small>
+        <p class="next-title">Flwn</p>
+      </div>
+      <div class="next-actions">
+        <a class="btn primary" href="flwn.html">view Flwn &rarr;</a>
+        <a class="btn" href="index.html">back to home</a>
+      </div>
+    </nav>
+  </main>
+
+  <footer id="contact" class="contact">
+    <h2>get in touch</h2>
+    <a class="email" href="mailto:hmahmoud.hm2004@gmail.com">hmahmoud.hm2004@gmail.com</a>
+    <p><a class="phone" href="tel:+201220385548">+20 122 038 5548</a> · Cairo, Egypt</p>
+    <div class="links">
+      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
+      <a href="Hesham_Elshimy_CV.pdf" download>Download CV</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
