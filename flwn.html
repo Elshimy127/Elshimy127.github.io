@@ -3,219 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flwn · Hesham Elshimy</title>
-  <meta name="description" content="Flwn: AI-native workspace for software teams. Backend lead case study by Hesham Elshimy — Go, Gin, FastAPI, Python and PostgreSQL.">
-  <meta property="og:title" content="Flwn · Hesham Elshimy">
-  <meta property="og:description" content="AI-native workspace for software teams where people and AI agents share one memory of decisions, ownership, constraints and history.">
+  <title>Flwn, a project by Hesham Elshimy</title>
+  <meta name="description" content="Flwn is an AI-native workspace for software teams. Hesham Elshimy leads its backend: Go, Gin, FastAPI and PostgreSQL.">
+  <meta property="og:title" content="Flwn, a project by Hesham Elshimy">
+  <meta property="og:description" content="Flwn is an AI-native workspace for software teams. Hesham Elshimy leads its backend: Go, Gin, FastAPI and PostgreSQL.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://elshimy127.github.io/media/flwn-overview-poster.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' font-family='cursive' font-weight='700' text-anchor='middle' fill='%23ffd54a'%3Eh%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body class="page-flwn">
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="page" id="top">
+<div class="layout">
 
-  <nav class="nav" aria-label="Main">
+  <div class="side">
     <a class="logo" href="index.html">hesham<span>.</span></a>
-    <div class="nav-links">
-      <a href="index.html#projects" aria-current="page">projects</a>
-      <a href="index.html#teaching">teaching</a>
-      <a href="index.html#experience">experience</a>
-      <a href="index.html#skills">skills</a>
-      <a href="#contact">contact</a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="projects.html" class="in-section">projects</a>
+          <ul class="subnav"><li><a href="flwn.html" aria-current="page">Flwn</a></li><li><a href="pitiq.html">PitIQ</a></li></ul>
+        </li>
+        <li><a href="teaching.html">teaching</a></li>
+        <li><a href="experience.html">experience</a></li>
+      </ul>
+    </nav>
+    <div class="side-contact">
+      <a class="btn small" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
+      <a href="mailto:hmahmoud.hm2004@gmail.com">Email me</a>
+      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
     </div>
-  </nav>
+  </div>
 
+  <div class="content">
   <main id="main">
-    <div class="breadcrumb">
-      <a class="back-link" href="index.html#projects">&larr; back to all projects</a>
-    </div>
-
-    <header class="case-header">
-      <div class="case-kicker">
-        <span class="tag">graduation project</span>
-        <span class="case-tagline">"Work, together with AI."</span>
-      </div>
-      <h1>Flwn</h1>
-      <p class="case-pitch">An AI-native workspace for software teams where people and AI agents work from one shared memory of decisions, ownership, constraints and history — with agents acting under human approval.</p>
-
-      <dl class="facts">
-        <div>
-          <dt>My role</dt>
-          <dd>Backend Lead</dd>
-        </div>
-        <div>
-          <dt>Team</dt>
-          <dd>Team of 10</dd>
-        </div>
-        <div>
-          <dt>Timeline</dt>
-          <dd>Oct 2026 – present</dd>
-        </div>
-        <div>
-          <dt>Stack</dt>
-          <dd>Go, Gin, FastAPI, Python, PostgreSQL</dd>
-        </div>
-      </dl>
-      <p class="private-note">Repositories are private.</p>
+    <header class="case-head">
+      <h1 class="page-title">Flwn</h1>
+      <p class="lead">A workspace where a software team and its AI agents work from one shared memory: decisions, ownership, constraints and history. Agents do the work, and people approve it.</p>
     </header>
 
-    <section aria-labelledby="overview-heading">
-      <h2 id="overview-heading" class="section-title"><span>quick overview</span></h2>
-      <figure class="video-block">
-        <span class="video-tape" aria-hidden="true">1:07 overview</span>
-        <div class="video-frame">
-          <video controls playsinline preload="none" poster="media/flwn-overview-poster.jpg" width="1920" height="1080" aria-describedby="flwn-ov-cap">
-            <source src="media/flwn-overview.mp4" type="video/mp4">
-            <a href="media/flwn-overview.mp4">Download the Flwn overview video (MP4)</a>
-          </video>
-        </div>
-        <figcaption id="flwn-ov-cap">Fast explanation of the Flwn idea (1:07, with audio).</figcaption>
-      </figure>
-    </section>
-
-    <section aria-labelledby="my-role-heading">
-      <div class="my-work-card">
-        <h2 id="my-role-heading" class="section-title"><span>what I did</span></h2>
-        <ul class="my-work-list">
-          <li>
-            <strong>Lead the Go backend</strong>
-            Lead the backend, including polishing it and reviewing the team's code.
-          </li>
-          <li>
-            <strong>Contribute to system design</strong>
-            Contribute to the two-service design: a Go gateway and a Python data engine, built around a single write path and isolated workspaces.
-          </li>
-          <li>
-            <strong>Set up the Go service &amp; OpenAPI contract</strong>
-            Set up the Go/Gin service, its business domains, and the OpenAPI contract between the backend and the data engine.
-          </li>
-          <li>
-            <strong>Help build the data engine</strong>
-            Help build the FastAPI/Python data engine that stores and serves all project context.
-          </li>
-          <li>
-            <strong>Meetings &amp; service integrations</strong>
-            Responsible for the meetings domain and service integrations on the backend.
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section aria-label="Problem and idea">
-      <div class="two-col">
-        <div class="note-box">
-          <h2>The problem</h2>
-          <p>Software teams scatter decisions, ownership, constraints and history across chats, docs, tickets and meetings. When AI agents join that workflow without shared context or clear guardrails, they either guess blindly or act without oversight.</p>
-        </div>
-        <div class="note-box">
-          <h2>The idea</h2>
-          <p>Give both people and AI agents one shared memory of the project. Every workspace stays isolated, every write passes through a single path, and agents propose and execute work under explicit human approval.</p>
-        </div>
-      </div>
-    </section>
-
-    <section aria-labelledby="how-heading">
-      <h2 id="how-heading" class="section-title"><span>how it works</span></h2>
-      <div class="flow-wrap">
-        <ol class="flow-steps" aria-label="Flwn request flow">
-          <li class="flow-box">
-            <span class="flow-num">1</span>
-            <h3>You ask</h3>
-            <p>You ask a question or @mention an agent in workspace chat.</p>
-          </li>
-
-          <li class="flow-box mine">
-            <span class="flow-num">2</span>
-            <h3>Go backend</h3>
-            <p>Checks who you are, which workspace you belong to, and whether the action is allowed.</p>
-            <span class="flow-badge">I lead this</span>
-          </li>
-
-          <li class="flow-box">
-            <span class="flow-num">3</span>
-            <h3>Agents plan &amp; act</h3>
-            <p>AI agents plan, execute and review proposed changes using the workspace's context.</p>
-          </li>
-
-          <li class="flow-box approval">
-            <span class="flow-num">4</span>
-            <h3>Human approves</h3>
-            <p>A teammate reviews and approves before changes land in the workspace.</p>
-          </li>
-        </ol>
-
-        <div class="flow-vert-arrow" aria-hidden="true">
-          <svg width="28" height="28" viewBox="0 0 28 28"><path d="M14 4 V24 M9 9 L14 4 L19 9 M9 19 L14 24 L19 19" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-
-        <div class="flow-memory">
-          <div>
-            <h3>Shared memory &amp; Python data engine</h3>
-            <p>Stores and serves all project context — decisions, ownership, constraints and history — through a single write path per isolated workspace.</p>
+    <div class="case-top">
+        <div class="player">
+          <div class="player-tabs" hidden>
+            <button type="button" data-video="overview" aria-pressed="true">The idea <span>1:07</span></button>
+            <button type="button" data-video="tour" aria-pressed="false">Full tour <span>2:35</span></button>
           </div>
-          <span class="flow-badge">I help build this</span>
+          <figure class="video" id="overview">
+            <video controls playsinline preload="none" poster="media/flwn-overview-poster.jpg" width="1920" height="1080" aria-label="Flwn: the idea">
+              <source src="media/flwn-overview.mp4" type="video/mp4">
+              <a href="media/flwn-overview.mp4">Download this video (MP4)</a>
+            </video>
+            <figcaption>A fast explanation of the idea.</figcaption>
+          </figure>
+          <figure class="video" id="tour">
+            <video controls playsinline preload="none" poster="media/flwn-tour-poster.jpg" width="1920" height="1080" aria-label="Flwn: full tour">
+              <source src="media/flwn-tour.mp4" type="video/mp4">
+              <a href="media/flwn-tour.mp4">Download this video (MP4)</a>
+            </video>
+            <figcaption>A full walk through the workspace. This one has no sound.</figcaption>
+          </figure>
         </div>
-      </div>
+
+      <section class="mine" aria-labelledby="mine">
+        <h2 id="mine">What I did</h2>
+        <ul>
+          <li><strong>Lead the backend,</strong> polish it and review the team's code.</li>
+          <li><strong>Set up the Go service,</strong> its business domains, and the OpenAPI contract with the data engine.</li>
+          <li><strong>Contribute to the system design:</strong> a Go gateway and a Python data engine, with a single write path and isolated workspaces.</li>
+          <li><strong>Help build the data engine</strong> that stores and serves all project context.</li>
+          <li><strong>Responsible for meetings and service integrations</strong> on the backend.</li>
+        </ul>
+      </section>
+    </div>
+
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Backend lead</dd></div>
+      <div><dt>Team</dt><dd>10 people, graduation project</dd></div>
+      <div><dt>When</dt><dd>October 2026 to now</dd></div>
+      <div><dt>Built with</dt><dd>Go, Gin, FastAPI, Python, PostgreSQL</dd></div>
+    </dl>
+
+    <section aria-labelledby="how">
+      <h2 id="how">How a request moves through Flwn</h2>
+      <ol class="flow">
+        <li><h3>You ask</h3><p>Ask a question or mention an agent in the chat.</p></li>
+        <li class="hot"><h3>Go backend</h3><p>Checks who you are, which workspace you are in, and if the action is allowed.</p><span class="note">I lead this</span></li>
+        <li><h3>Agents work</h3><p>They plan, execute and review, using the team's context.</p></li>
+        <li><h3>A person approves</h3><p>Nothing lands until a teammate says yes.</p></li>
+      </ol>
+      <div class="flow-base"><h3>Shared memory and data engine</h3><p>Python service that stores and serves the team's context.</p><span class="note">I help build this</span></div>
     </section>
 
-    <section class="team-section" aria-labelledby="team-heading">
-      <h2 id="team-heading" class="team-heading">What the team built</h2>
-      <p class="team-note">Flwn is built by a team of 10. The features visible in the product tour represent shared team work:</p>
-      <ul class="team-list">
-        <li>Project board for tracking work and ownership</li>
-        <li>Human approval queue for agent actions</li>
-        <li>Team chat with @mentioned AI agents</li>
-        <li>Events and polls created directly from chat</li>
-        <li>Shared workspace calendar</li>
-        <li>Collaborative workspace docs</li>
-        <li>Shared project memory view</li>
-        <li>Workspace-wide search</li>
-        <li>Customizable UI themes</li>
-      </ul>
-    </section>
+    <div class="split">
+      <section aria-labelledby="why">
+        <h2 id="why">Why we are building it</h2>
+        <p>Teams scatter their decisions across chats, docs, tickets and meetings. An AI agent that joins without that context either guesses or acts with no one watching.</p>
+        <p>Flwn gives people and agents the same memory, and keeps a person in charge of what gets accepted.</p>
+      </section>
+      <section aria-labelledby="team">
+        <h2 id="team">What the team built</h2>
+        <p>The videos show the work of all 10 of us:</p>
+        <ul class="plain-list">
+          <li>Project board and calendar</li><li>Approval queue for agent work</li><li>Team chat with AI agents</li><li>Events and polls from chat</li><li>Docs and shared memory</li><li>Search and themes</li>
+        </ul>
+      </section>
+    </div>
 
-    <section aria-labelledby="tour-heading">
-      <h2 id="tour-heading" class="section-title"><span>full product tour</span></h2>
-      <figure class="video-block">
-        <span class="video-tape" aria-hidden="true">2:35 tour · no sound</span>
-        <div class="video-frame">
-          <video controls playsinline preload="none" poster="media/flwn-tour-poster.jpg" width="1920" height="1080" aria-describedby="flwn-tour-cap">
-            <source src="media/flwn-tour.mp4" type="video/mp4">
-            <a href="media/flwn-tour.mp4">Download the Flwn product tour video (MP4)</a>
-          </video>
-        </div>
-        <figcaption id="flwn-tour-cap">Full walkthrough of the Flwn workspace (2:35, silent screen recording).</figcaption>
-      </figure>
-    </section>
-
-    <nav class="next-project" aria-label="Other project">
-      <div>
-        <small>Next project</small>
-        <p class="next-title">PitIQ</p>
-      </div>
-      <div class="next-actions">
-        <a class="btn primary" href="pitiq.html">view PitIQ &rarr;</a>
-        <a class="btn" href="index.html">back to home</a>
-      </div>
-    </nav>
+    <nav class="next" aria-label="More projects"><a class="btn" href="projects.html">all projects</a><a class="btn primary" href="pitiq.html">next: PitIQ</a></nav>
   </main>
 
   <footer id="contact" class="contact">
-    <h2>get in touch</h2>
+    <h2>Get in touch</h2>
     <a class="email" href="mailto:hmahmoud.hm2004@gmail.com">hmahmoud.hm2004@gmail.com</a>
-    <p><a class="phone" href="tel:+201220385548">+20 122 038 5548</a> · Cairo, Egypt</p>
-    <div class="links">
-      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
-      <a href="Hesham_Elshimy_CV.pdf" download>Download CV</a>
-    </div>
+    <a href="tel:+201220385548">+20 122 038 5548</a>
+    <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
+    <span>Cairo, Egypt</span>
   </footer>
+  </div>
 
 </div>
 </body>

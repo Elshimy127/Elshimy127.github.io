@@ -3,274 +3,91 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hesham Elshimy · Software Engineer (Backend)</title>
-  <meta name="description" content="Software engineering student and backend developer in Cairo working with Go, Node.js and NestJS. Explore Flwn, PitIQ and my teaching work.">
-  <meta property="og:title" content="Hesham Elshimy · Software Engineer (Backend)">
-  <meta property="og:description" content="Backend developer in Cairo working with Go, Node.js and NestJS. Leading the Go backend of Flwn and interned at Sprints on a 250k+ user LMS.">
+  <title>Hesham Elshimy, backend software engineer</title>
+  <meta name="description" content="Software engineering student and backend developer in Cairo who loves learning, works across technologies and shares what he learns.">
+  <meta property="og:title" content="Hesham Elshimy, backend software engineer">
+  <meta property="og:description" content="Software engineering student and backend developer in Cairo who loves learning, works across technologies and shares what he learns.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://elshimy127.github.io/avatar.png">
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' font-family='cursive' font-weight='700' text-anchor='middle' fill='%23ffd54a'%3Eh%3C/text%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Old one-page links such as /#projects now open the matching page.
+    (function () {
+      var to = { '#projects': 'projects.html', '#teaching': 'teaching.html', '#experience': 'experience.html', '#skills': 'experience.html#skills', '#education': 'experience.html#education' }[location.hash];
+      if (to) location.replace(to);
+    })();
+  </script>
 </head>
-<body>
+<body class="page-index">
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="page" id="top">
+<div class="layout">
 
-  <nav class="nav" aria-label="Main">
-    <a class="logo" href="#top" aria-current="page">hesham<span>.</span></a>
-    <div class="nav-links">
-      <a href="#projects">projects</a>
-      <a href="#teaching">teaching</a>
-      <a href="#experience">experience</a>
-      <a href="#skills">skills</a>
-      <a href="#contact">contact</a>
+  <div class="side">
+    <a class="logo" href="index.html">hesham<span>.</span></a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="index.html" aria-current="page">home</a></li>
+        <li><a href="projects.html">projects</a>
+          <ul class="subnav"><li><a href="flwn.html">Flwn</a></li><li><a href="pitiq.html">PitIQ</a></li></ul>
+        </li>
+        <li><a href="teaching.html">teaching</a></li>
+        <li><a href="experience.html">experience</a></li>
+      </ul>
+    </nav>
+    <div class="side-contact">
+      <a class="btn small" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
+      <a href="mailto:hmahmoud.hm2004@gmail.com">Email me</a>
+      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
     </div>
-  </nav>
+  </div>
 
+  <div class="content">
   <main id="main">
     <header class="hero">
       <div class="hero-text">
-        <div class="tag">software engineer · backend</div>
-        <h1>Hi, I'm Hesham. I build <span>backends</span>.</h1>
-        <p>Software engineering student in Cairo working with Go, Node.js and NestJS. I lead the Go backend of Flwn, a 10-person graduation project, and interned at Sprints on a learning platform serving 250k+ users.</p>
+        <h1>Hi, I'm Hesham.<br>I build <span>backends</span>.</h1>
+        <p>I'm a software engineering student in Cairo who is always learning. I'm flexible between technologies: I have built with Go, NestJS, FastAPI and Laravel, and I pick up what the project needs.</p>
+        <p>I also love sharing what I learn. So what you'll see here is a mix of both: things I built, and things I taught.</p>
         <div class="buttons">
-          <a class="btn primary" href="#projects">see my work</a>
+          <a class="btn primary" href="projects.html">see my projects</a>
           <a class="btn" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
         </div>
       </div>
-      <div class="portrait-wrap">
-        <div class="portrait">
-          <img src="avatar.png" alt="Illustrated portrait of Hesham Elshimy" width="290" height="290">
-        </div>
-        <svg class="star" aria-hidden="true" width="84" height="84" viewBox="0 0 90 90"><path d="M45 8 L53 34 L80 36 L58 52 L66 80 L45 63 L24 80 L32 52 L10 36 L37 34 Z" fill="#ffd54a" stroke="#111" stroke-width="3" stroke-linejoin="round"/></svg>
-        <svg class="squiggle" aria-hidden="true" width="114" height="38" viewBox="0 0 120 40"><path d="M4 22 Q20 2 36 22 T68 22 T100 22 T116 18" fill="none" stroke="#3f6fe0" stroke-width="5" stroke-linecap="round"/></svg>
+      <div class="portrait"><img src="avatar.png" alt="Illustrated portrait of Hesham Elshimy" width="290" height="290">
+        <svg class="star" aria-hidden="true" viewBox="0 0 90 90"><path d="M45 8 L53 34 L80 36 L58 52 L66 80 L45 63 L24 80 L32 52 L10 36 L37 34 Z" fill="#ffd54a" stroke="#111" stroke-width="3" stroke-linejoin="round"/></svg>
       </div>
     </header>
 
-    <ul class="proof" aria-label="Highlights">
-      <li><strong>250k+</strong> users on the production LMS I worked on at Sprints</li>
-      <li><strong>Top Achiever</strong> selected for a second month on site with Sprints' engineering team</li>
-      <li><strong>1st place</strong> Egyptian Chinese University competitive programming contest</li>
-    </ul>
-
-    <section id="projects">
-      <h2 class="section-title"><span>projects</span></h2>
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="project-thumb">
-            <img src="media/flwn-overview-poster.jpg" alt="Flwn AI-native workspace demo preview" width="1280" height="720" loading="lazy">
-            <span class="play-badge" aria-hidden="true">&#9654; 2 videos</span>
-          </div>
-          <div class="project-head">
-            <h3><a class="project-link" href="flwn.html">Flwn</a></h3>
-            <span class="project-meta">Team of 10 · Oct 2026 – present</span>
-          </div>
-          <p class="project-pitch">AI-native workspace for software teams where people and AI agents share one memory of decisions, ownership, constraints and history.</p>
-          <div class="my-part">
-            <strong>My part:</strong> Lead the Go backend, contribute to system design (Go gateway + Python data engine), set up the Go service and OpenAPI contract, and review the team's code.
-          </div>
-          <div class="project-foot">
-            <div class="chips">
-              <span class="chip">Go</span>
-              <span class="chip">Gin</span>
-              <span class="chip">FastAPI</span>
-              <span class="chip">Python</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip plain">graduation project</span>
-            </div>
-            <span class="card-cta" aria-hidden="true">watch demo &amp; read more &rarr;</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-thumb">
-            <img src="media/pitiq-overview-poster.jpg" alt="PitIQ educational quiz platform demo preview" width="1280" height="720" loading="lazy">
-            <span class="play-badge" aria-hidden="true">&#9654; 2 videos</span>
-          </div>
-          <div class="project-head">
-            <h3><a class="project-link" href="pitiq.html">PitIQ</a></h3>
-            <span class="project-meta">Team of 5 · Sprints 2026</span>
-          </div>
-          <p class="project-pitch">Educational quiz and assessment platform for academies, training centers, schools and universities.</p>
-          <div class="my-part">
-            <strong>My part:</strong> Owned the student journey end to end — UI identity and design system, Next.js Student Portal (dashboard, quiz-taking, results), and the NestJS quiz-flow orchestrator.
-          </div>
-          <div class="project-foot">
-            <div class="chips">
-              <span class="chip">Next.js</span>
-              <span class="chip">NestJS</span>
-              <span class="chip">Prisma</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip plain">1-month internship</span>
-            </div>
-            <span class="card-cta" aria-hidden="true">watch demo &amp; read more &rarr;</span>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="teaching">
-      <h2 class="section-title"><span>teaching &amp; learning</span></h2>
-      <p class="section-intro">I care deeply about learning how systems really work and helping other students build strong foundations.</p>
-
-      <div class="teaching-grid">
-        <article class="teach-card">
-          <h3>Course Content Creator (Golang)</h3>
-          <div class="teach-org">CS Skilled Academy</div>
-          <p class="teach-sub">Supervised by Dr. Mostafa Saad (Senior Computer Vision Engineer, NVIDIA)</p>
-          <p>Adapted a C++ programming course into an intensive Go course covering fundamentals, concurrency and advanced topics. Wrote in-depth slides on Go's memory model and goroutines.</p>
-        </article>
-
-        <article class="teach-card">
-          <h3>Vice President &amp; Problem Solving Instructor</h3>
-          <div class="teach-org">ICPC ECU Student Branch</div>
-          <p>Trained around 100 students for the Egyptian Collegiate Programming Contest (ECPC) in algorithmic problem-solving and competitive programming techniques.</p>
-        </article>
-
-        <article class="teach-card">
-          <h3>Coding Instructor &amp; Educational Head</h3>
-          <div class="teach-org">U-Code Academy</div>
-          <p>Led and supported two other instructors to keep teaching quality high. Created two "Code Mystery" C++ courses (basics, OOP, problem-solving) and taught around 100 students in 3 cohorts.</p>
-        </article>
-
-        <article class="teach-card">
-          <h3>Coding Instructor for Kids</h3>
-          <div class="teach-org">Robus Academy</div>
-          <p>Taught coding basics, logic and problem-solving through interactive lessons using Scratch.</p>
-        </article>
-      </div>
-
-      <p class="teach-note">Also mentored 3 virtual internship teams and helped shape student evaluation at Sprints &rarr; <a href="#experience">see experience</a>.</p>
-
-      <!-- To add talks, videos or slides later, uncomment and duplicate <li> items:
-      <h3>talks &amp; material</h3>
-      <ul class="materials">
-        <li class="material">
-          <span class="chip">video</span>
-          <a href="URL">Title of talk or video</a>
-          <p>Short one-line description of what it covers.</p>
-        </li>
-      </ul>
-      -->
-    </section>
-
-    <section id="experience">
-      <h2 class="section-title"><span>experience</span></h2>
-      <div class="exp-row">
-        <article class="exp-card">
-          <h3>Software Engineering Intern · Sprints</h3>
-          <div class="meta">2026 · 2 months</div>
-          <ul>
-            <li>Built <a href="pitiq.html">PitIQ</a>, a full-stack quiz platform, with a team of 5 during a 1-month virtual internship.</li>
-            <li>Selected as a Top Achiever and invited to a second month on site with Sprints' engineering team.</li>
-            <li>Worked on Dockerizing Sprints' production learning management system (250k+ users).</li>
-            <li>Fixed bugs and built small features in the live Laravel codebase.</li>
-            <li>Mentored 3 virtual internship teams on project organization and technical approach, and helped shape student evaluation.</li>
-          </ul>
-          <div class="chips">
-            <span class="chip">NestJS</span>
-            <span class="chip">React</span>
-            <span class="chip">Next.js</span>
-            <span class="chip">PHP</span>
-            <span class="chip">Laravel</span>
-            <span class="chip">Blade</span>
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">Docker</span>
-          </div>
-        </article>
-
-        <aside class="trophy" aria-label="Achievement">
-          <strong>1st place</strong>
-          <span>Egyptian Chinese University Competitive Programming Contest</span>
-        </aside>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2 class="section-title"><span>what I work with</span></h2>
-      <div class="skills">
-        <div class="skill-group">
-          <h3>Languages</h3>
-          <div class="chips">
-            <span class="chip">Go (Golang)</span>
-            <span class="chip">JavaScript</span>
-            <span class="chip">TypeScript</span>
-            <span class="chip">C++</span>
-            <span class="chip">PHP</span>
-            <span class="chip">Python</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Backend</h3>
-          <div class="chips">
-            <span class="chip">Node.js</span>
-            <span class="chip">Express</span>
-            <span class="chip">NestJS</span>
-            <span class="chip">Gin</span>
-            <span class="chip">FastAPI</span>
-            <span class="chip">Laravel</span>
-            <span class="chip">REST APIs</span>
-            <span class="chip">MVC Architecture</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Frontend</h3>
-          <div class="chips">
-            <span class="chip">React</span>
-            <span class="chip">Next.js</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Databases</h3>
-          <div class="chips">
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">MySQL</span>
-            <span class="chip">Prisma ORM</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Fundamentals</h3>
-          <div class="chips">
-            <span class="chip">Data Structures &amp; Algorithms</span>
-            <span class="chip">OOP</span>
-            <span class="chip">Design Patterns</span>
-            <span class="chip">SOLID Principles</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3>Tools</h3>
-          <div class="chips">
-            <span class="chip">Git</span>
-            <span class="chip">Postman</span>
-            <span class="chip">Docker</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="education">
-      <h2 class="section-title"><span>education</span></h2>
-      <h3>Egyptian Chinese University · Cairo, Egypt (2022 – present)</h3>
-      <p>Major: Engineering, Software &amp; Information Technology · GPA 3.6</p>
-    </section>
+    <div class="doors">
+      <a class="door door-projects" href="projects.html">
+        <span class="door-pics"><img src="media/flwn-tour-poster.jpg" alt="" width="1280" height="720"><img src="media/pitiq-overview-poster.jpg" alt="" width="1280" height="720"></span>
+        <span class="door-title">Projects</span>
+        <span class="door-text">Flwn and PitIQ: what they are, what I built, and videos of both.</span>
+      </a>
+      <a class="door door-teaching" href="teaching.html">
+        <span class="door-title">Teaching</span>
+        <span class="door-text">Go and C++ courses, contest training, and a Go concurrency lecture you can open.</span>
+      </a>
+      <a class="door door-exp" href="experience.html">
+        <span class="door-title">Experience</span>
+        <span class="door-text">Sprints internship on a platform with 250k+ users, skills and education.</span>
+      </a>
+    </div>
   </main>
 
   <footer id="contact" class="contact">
-    <h2>get in touch</h2>
+    <h2>Get in touch</h2>
     <a class="email" href="mailto:hmahmoud.hm2004@gmail.com">hmahmoud.hm2004@gmail.com</a>
-    <p><a class="phone" href="tel:+201220385548">+20 122 038 5548</a> · Cairo, Egypt</p>
-    <div class="links">
-      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
-      <a href="Hesham_Elshimy_CV.pdf" download>Download CV</a>
-    </div>
+    <a href="tel:+201220385548">+20 122 038 5548</a>
+    <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
+    <span>Cairo, Egypt</span>
   </footer>
+  </div>
 
 </div>
 </body>
