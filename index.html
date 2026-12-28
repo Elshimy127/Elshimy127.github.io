@@ -12,7 +12,7 @@
   <meta name="twitter:card" content="summary">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='45' font-size='38' font-family='cursive' font-weight='700' text-anchor='middle' fill='%23ffd54a'%3Eh%3C/text%3E%3C/svg%3E">
   <link rel="preload" href="fonts/caveat-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=f01556b5">
+  <link rel="stylesheet" href="styles.css?v=f9290c73">
   <script>
     // Old one-page links such as /#projects now open the matching page.
     (function () {
@@ -23,29 +23,19 @@
 </head>
 <body class="page-index">
 <a class="skip-link" href="#main">Skip to content</a>
-<div class="layout">
+<div class="wrap">
 
-  <div class="side">
-    <a class="logo" href="index.html">hesham<span>.</span></a>
+  <header class="top">
+    <a class="logo" href="index.html" aria-current="page">hesham<span>.</span></a>
     <nav aria-label="Main">
       <ul class="nav">
-        <li><a href="index.html" aria-current="page">home</a></li>
-        <li><a href="projects.html">projects</a>
-          <ul class="subnav"><li><a href="flwn.html">Flwn</a></li><li><a href="pitiq.html">PitIQ</a></li></ul>
-        </li>
+        <li><a href="projects.html">projects</a></li>
         <li><a href="teaching.html">teaching</a></li>
         <li><a href="experience.html">experience</a></li>
       </ul>
     </nav>
-    <div class="side-contact">
-      <a class="btn small" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
-      <a href="mailto:hmahmoud.hm2004@gmail.com">Email me</a>
-      <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
+  </header>
 
-  <div class="content">
   <main id="main">
     <header class="hero">
       <div class="hero-text">
@@ -53,8 +43,7 @@
         <p>I'm a software engineering student in Cairo who is always learning. I'm flexible between technologies: I have built with Go, NestJS, FastAPI and Laravel, and I pick up what the project needs.</p>
         <p>I also love sharing what I learn. So what you'll see here is a mix of both: things I built, and things I taught.</p>
         <div class="buttons">
-          <a class="btn primary" href="projects.html">see my projects</a>
-          <a class="btn" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
+          <a class="btn primary" href="Hesham_Elshimy_CV.pdf" download>download CV</a>
         </div>
       </div>
       <div class="portrait"><img src="avatar.png" alt="Illustrated portrait of Hesham Elshimy" width="290" height="290">
@@ -62,32 +51,21 @@
       </div>
     </header>
 
-    <div class="doors">
-      <a class="door door-projects" href="projects.html">
-        <span class="door-pics"><img src="media/flwn-tour-poster.jpg" alt="" width="1280" height="720"><img src="media/pitiq-overview-poster.jpg" alt="" width="1280" height="720"></span>
-        <span class="door-title">Projects</span>
-        <span class="door-text">Flwn and PitIQ: what they are, what I built, and videos of both.</span>
-      </a>
-      <a class="door door-teaching" href="teaching.html">
-        <span class="door-title">Teaching</span>
-        <span class="door-text">Go and C++ courses, contest training, and a Go concurrency lecture you can open.</span>
-      </a>
-      <a class="door door-exp" href="experience.html">
-        <span class="door-title">Experience</span>
-        <span class="door-text">Sprints internship on a platform with 250k+ users, skills and education.</span>
-      </a>
-    </div>
+    <ul class="index-list">
+      <li><a href="flwn.html"><span class="name">Flwn</span><span>A workspace where software teams and AI agents share one memory. I lead the backend.</span></a></li>
+      <li><a href="pitiq.html"><span class="name">PitIQ</span><span>A quiz platform for schools and academies. I owned the student side, from design to backend.</span></a></li>
+      <li><a href="teaching.html"><span class="name">Teaching</span><span>Go and C++ courses, and training for the ICPC programming contest.</span></a></li>
+      <li><a href="experience.html"><span class="name">Experience</span><span>Internship at Sprints, on a learning platform with 250k+ users.</span></a></li>
+    </ul>
   </main>
 
   <footer id="contact" class="contact">
-    <h2>Get in touch</h2>
-    <a class="email" href="mailto:hmahmoud.hm2004@gmail.com">hmahmoud.hm2004@gmail.com</a>
+    <a href="mailto:hmahmoud.hm2004@gmail.com">hmahmoud.hm2004@gmail.com</a>
     <a href="tel:+201220385548">+20 122 038 5548</a>
     <a href="https://github.com/Elshimy127" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/hesham-elshimy-03b989266/" rel="noopener">LinkedIn</a>
-    <span>Cairo, Egypt</span>
+    <a href="Hesham_Elshimy_CV.pdf" download>Download CV</a>
   </footer>
-  </div>
 
 </div>
 </body>
